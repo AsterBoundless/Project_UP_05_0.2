@@ -1,0 +1,74 @@
+# ===== Build results (сборка и компиляция) =====
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Ll]og/
+[Ll]ogs/
+
+# ===== Visual Studio / IDE =====
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# ===== NuGet / Packages =====
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ===== Entity Framework / Локальные БД =====
+# Если используете локальную SQLite-базу, игнорируем файлы БД:
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+# ВАЖНО: папку Data/ целиком игнорировать не нужно, 
+# если там лежат миграции или классы контекста!
+
+# ===== Секреты и локальные настройки =====
+# Локальные переопределения конфигов (с реальными паролями/ключами)
+appsettings.*.local.json
+appsettings.Local.json
+*.pfx
+*.p12
+secrets.json
+
+# ===== Тесты и покрытие кода =====
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+coverage*.info
+
+# ===== Логи и временные файлы =====
+*.log
+*.tmp
+*.temp
+*.cache
+*.pid
+*.seed
+*.pid.lock
+
+# ===== OS / Редакторы =====
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
